@@ -1,24 +1,40 @@
-{ 
-    "persons": [
-        {
-            "name": "Arto Hellas",
-            "number": "040-123456",
-            "id": "1"
-        },
-        {
-            "name": "Ada Lovelace",
-            "number": "39-44-5323523",
-            "id": "2" 
-        },
-        {
-            "name": "Dan Abramov",
-            "number": "12-43-234345",
-            "id": "3"
-        },
-        {
-            "name": "Mary Poppendieck",
-            "number": "39-23-6423122",
-            "id": "4"
-        }
-    ]
+{
+  "persons": [
+    {
+      "name": "Arto Hellas",
+      "number": "123",
+      "id": "1"
+    },
+    {
+      "name": "Ada Lovelace",
+      "number": "39-44-5323523",
+      "id": "2"
+    },
+    {
+      "name": "Dan Abramov",
+      "number": "12-43-234345",
+      "id": "3"
+    },
+    {
+      "name": "Mary Poppendieck",
+      "number": "39-23-6423122",
+      "id": "4"
+    },
+    {
+      "name": "teste Back end",
+      "number": "334412121",
+      "id": "kmQLdtUxEuk"
+    },
+    {
+      "name": "testeNome",
+      "number": "2222",
+      "id": "5J6hADJmswA"
+    },
+    {
+      "name": "testeNovo",
+      "number": "1212121",
+      "id": "PMJ8tWodPew"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
